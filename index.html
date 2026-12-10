@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MY Store – Vêtements streetwear</title>
+<meta name="description" content="MY Store : t-shirts, hoodies, joggings, ensembles et robes. Livraison partout au Maroc, paiement à la livraison.">
+<link rel="icon" href="images/logo.jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="logo" href="#top" aria-label="MY Store – accueil"><img src="images/logo.jpeg" alt="MY Store"></a>
+  <nav class="nav" id="nav" aria-label="Navigation principale">
+    <a href="#collection">Collection</a>
+    <a href="#engagements">Nos engagements</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button class="cart-btn" id="openCart" aria-label="Ouvrir le panier">
+    Panier <span class="badge" id="cartCount">0</span>
+  </button>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Des pièces simples, coupées pour durer.</h1>
+      <p>T-shirts oversize, hoodies et joggings en coton épais. Le logo MY, discret sur le cœur.</p>
+      <div class="hero-actions">
+        <a class="btn btn-light" href="#collection">Voir la collection</a>
+        <a class="btn btn-ghost" href="#engagements">Livraison &amp; retours</a>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="images/ensemble.jpeg" alt="Ensemble hoodie zippé et jogging noirs MY Store">
+      <span class="hero-tag">Ensemble noir · 649 DH</span>
+    </div>
+  </section>
+
+  <section class="section" id="collection">
+    <div class="section-head">
+      <h2>La collection</h2>
+      <div class="filters" role="group" aria-label="Filtrer les produits">
+        <button class="chip active" data-filter="all">Tout</button>
+        <button class="chip" data-filter="hauts">Hauts</button>
+        <button class="chip" data-filter="bas">Bas</button>
+        <button class="chip" data-filter="ensembles">Ensembles</button>
+        <button class="chip" data-filter="robes">Robes</button>
+      </div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section class="section values" id="engagements">
+    <h2>Commander en confiance</h2>
+    <div class="values-grid">
+      <div><h3>Livraison partout au Maroc</h3><p>Casablanca sous 24 à 48 h, autres villes sous 3 à 5 jours. Gratuite dès 500 DH.</p></div>
+      <div><h3>Paiement à la livraison</h3><p>Vous payez en espèces quand le colis arrive. Aucun paiement en ligne.</p></div>
+      <div><h3>Échange sous 7 jours</h3><p>Mauvaise taille ? On échange, article non porté et étiquette en place.</p></div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer" id="contact">
+  <div class="footer-in">
+    <div>
+      <h2>Une question ? Écrivez-nous.</h2>
+      <p>Réponse rapide sur WhatsApp, tous les jours de 10h à 21h.</p>
+      <a class="btn btn-dark" id="waContact" href="#" target="_blank" rel="noopener">Ouvrir WhatsApp</a>
+    </div>
+    <div class="foot-links">
+      <a href="#collection">Collection</a>
+      <a href="#engagements">Livraison &amp; retours</a>
+      <a href="#" aria-label="Instagram">Instagram</a>
+    </div>
+  </div>
+  <p class="copy">© 2026 MY Store. Tous droits réservés.</p>
+</footer>
+
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer" aria-label="Panier" aria-hidden="true">
+  <div class="drawer-head">
+    <h2>Votre panier</h2>
+    <button class="close" id="closeCart" aria-label="Fermer le panier">✕</button>
+  </div>
+  <div class="drawer-body" id="cartItems"></div>
+  <div class="drawer-foot">
+    <div class="total"><span>Total</span><strong id="cartTotal">0 DH</strong></div>
+    <p class="note" id="shipNote"></p>
+    <button class="btn btn-blue full" id="checkout">Commander sur WhatsApp</button>
+  </div>
+</aside>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
+</body>
+</html>
